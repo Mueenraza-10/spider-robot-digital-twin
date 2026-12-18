@@ -1,2 +1,27 @@
-# spider-robot-digital-twin
-Digital twin of a four-legged spider robot: SolidWorks model driven in Unity and linked over Wi-Fi to the physical ESP32-S3 walking robot.
+# Digital Twin of a Spider Robot
+
+A four-legged walking robot reproduced as a Unity digital twin and linked to the physical machine over Wi-Fi, so that the simulated robot and the real robot move together.
+
+## System Overview
+
+| Element | Detail |
+| --- | --- |
+| Mechanism | Quadruped with two servos per leg |
+| Controller | ESP32-S3 |
+| Sensing | Ultrasonic sensor mounted at the front of the chassis |
+| CAD | SolidWorks assembly exported into Unity |
+| Link | Wi-Fi between the Unity application and the robot |
+
+## Capabilities
+
+- Forward, backward, left and right walking on the physical robot
+- Unity model articulated from the SolidWorks assembly, with each leg joint driven independently
+- Operation of the physical robot from the Unity interface, with the twin following the commanded motion
+
+## Repository Status
+
+The CAD files, Unity project and firmware are being added progressively.
+
+## Author
+
+Mueen U Din - Mechatronics Engineering, Air University, Islamabad
