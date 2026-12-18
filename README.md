@@ -20,7 +20,7 @@ A four-legged walking robot reproduced as a Unity digital twin and linked to the
 
 ## Repository Status
 
-The CAD files, Unity project and firmware are being added progressively.
+Documentation, images and demonstration media for this project are being added progressively.
 
 ## Author
 
